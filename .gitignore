@@ -1,0 +1,4 @@
+# "interface file" - contains information about the file .o that GHC would need
+*.hi
+# "object file" - bytecodes that ready to be linked together
+*.o
